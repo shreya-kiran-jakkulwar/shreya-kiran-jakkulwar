@@ -1,18 +1,46 @@
-# Hi, I'm Shreya 👋
- 🎓 CSE Diploma Student
- 💻 Aspiring Frontend Developer
+# Hi, I'm Shreya Jakkulwar!
 
-# 🚀 Currently Learning
- React.js
- JavaScript (ES6+)
- API Integration
+🚀 Frontend Developer | React.js Enthusiast | CSE Diploma Student  
+💡 Building real-world projects in FinTech & Data Dashboards  
+🎯 Focused on becoming internship-ready in Web Development  
 
-# 📊 Focus Area
- Building FinTech Dashboards & Data Visualization Projects
+---
 
-# 📌 Goals
- Frontend Internship (June 2026)
- Build impactful real-world projects
+## About Me
+- 🌱 Currently learning **React.js + JavaScript + APIs**
+- 🛠️ Building projects like Expense Tracker, Dashboards, UI clones
+- 📊 Interested in Frontend + Data Visualization
 
-# 🔗 Connect with me
- LinkedIn: https://www.linkedin.com/in/shreyajakkulwar/
+---
+
+## Tech Stack
+- 💻 HTML | CSS | JavaScript  
+- ⚛️ React.js  
+- 🐍 Python (Basics)  
+- 🗄️ MySQL (Basics)  
+- 🔧 Git & GitHub  
+
+---
+
+## Featured Projects
+- 💰 Expense Tracker (React)
+- 📊 Data Dashboard (in progress)
+- 🌐 Portfolio Website (coming soon)
+
+---
+
+## GitHub Stats
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=shreyajakku08&show_icons=true&theme=radical)
+
+---
+
+## Languages Used
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=shreyajakku08&layout=compact&theme=radical)
+
+---
+
+## Connect With Me
+- LinkedIn: www.linkedin.com/in/shreyajakkulwar
+- Email: shreyajakku08@gmail.com  
+
+---
