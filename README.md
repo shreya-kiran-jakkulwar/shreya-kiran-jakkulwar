@@ -28,19 +28,3 @@
 - 🌐 Portfolio Website (coming soon)
 
 ---
-
-## GitHub Stats
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=shreyajakku08&show_icons=true&theme=radical&count_private=true)
-
----
-
-## Languages Used
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=shreyajakku08&layout=compact&theme=radical&langs_count=8)
-
----
-
-## Connect With Me
-- LinkedIn: in/shreyajakkulwar
-- Email: shreyajakku08@gmail.com  
-
----
